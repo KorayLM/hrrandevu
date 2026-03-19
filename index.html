@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Özel 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div id="floating-hearts"></div>
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- SECTION 1: HERO / INTRO -->
+    <!-- ═══════════════════════════════════ -->
+    <section id="hero" class="section">
+        <div class="hero-content">
+            <canvas id="heart-canvas" width="580" height="540"></canvas>
+            <h1 class="hero-title">Seni Seviyorum</h1>
+            <p class="hero-subtitle">💕 İyi Bayramlar 💕</p>
+            <div class="scroll-indicator">
+                <span>Aşağı Kaydır</span>
+                <div class="scroll-arrow">▼</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- SECTION 2: MESSAGE -->
+    <!-- ═══════════════════════════════════ -->
+    <section id="message-section" class="section">
+        <div class="section-inner">
+            <h2 class="section-title">Sana Bir Şey Söylemek İstiyorum...</h2>
+            <div class="love-letter">
+                <p>Her anımız birlikte geçirdiğimiz her saniye benim için çok değerli. Belki son zamanlarda bazı şeyler ters gitti ama kalbim hep seni söylüyor.</p>
+                <p>Bu küçük sürprizi sana hazırladım çünkü seni ne kadar sevdiğimi göstermek istedim. Hazır mısın anılarımıza yolculuğa çıkmaya? 💕</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Anılarımıza Bakalım</span>
+                <div class="scroll-arrow">▼</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- SECTION 4: PHOTO BOOK SLIDER -->
+    <!-- ═══════════════════════════════════ -->
+    <section id="gallery-section" class="section">
+        <div class="section-inner">
+            <h2 class="section-title">📖 Bizim Hikayemiz 📖</h2>
+            <p class="gallery-subtitle">Sayfaları çevirerek anılarımıza göz at...</p>
+            
+            <div class="book-container" id="book-container">
+                <div class="book-slider" id="book-slider">
+                    <!-- 10 Photos as Book Pages -->
+                    <div class="book-page active" data-index="0">
+                        <img src="photos/1.jpg" alt="Anı 1">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Seninleyken dertlerimi unutup sadece o anı yaşamayı seviyorum.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="1">
+                        <img src="photos/2.jpg" alt="Anı 2">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Birlikte paylaştığımız o eşsiz anılar asla unutulmamalı.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="2">
+                        <img src="photos/3.jpg" alt="Anı 3">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Kimsenin beni senin kadar iyi anlamadığını biliyorum.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="3">
+                        <img src="photos/4.jpg" alt="Anı 4">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Yarım kalan hayallerimizi birlikte tamamlayabiliriz.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="4">
+                        <img src="photos/5.jpg" alt="Anı 5">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Senin gülüşün, dünyadaki tüm karanlıkları aydınlatmaya yeter.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="5">
+                        <img src="photos/6.jpg" alt="Anı 6">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Hatalarımızdan ders çıkarıp çok daha güçlü dönebiliriz.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="6">
+                        <img src="photos/7.jpg" alt="Anı 7">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Kalbimin en derin yerinde her zaman sana ait bir yer var.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="7">
+                        <img src="photos/8.jpg" alt="Anı 8">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Seninle geçirdiğim her saniye benim için paha biçilemez.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="8">
+                        <img src="photos/9.jpg" alt="Anı 9">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Sensiz her şey biraz eksik, biraz tatsız kalıyor sevgilim.</p>
+                        </div>
+                    </div>
+                    <div class="book-page" data-index="9">
+                        <img src="photos/10.jpg" alt="Anı 10">
+                        <div class="page-footer">
+                            <p class="barisma-soru">Neden barışmalıyız? ✨</p>
+                            <p class="barisma-cevap">Yeni bir başlangıca, bizim için her şeyden çok inanıyorum.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button id="prev-page" class="slider-btn">←</button>
+                    <div class="page-indicator" id="page-indicator">1 / 10</div>
+                    <button id="next-page" class="slider-btn">→</button>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator" style="margin-top: 50px;">
+                <span>Son Bir Söz...</span>
+                <div class="scroll-arrow">▼</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- SECTION 5: ROMANTIC REASONS -->
+    <!-- ═══════════════════════════════════ -->
+    <section id="reasons-section" class="section">
+        <div class="section-inner reveal">
+            <h2 class="section-title">✨ Neden Tekrar "Biz"? ✨</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <h3>Seninleyken Her Şey Daha Renkli</h3>
+                    <p>Dünya senin yanındayken çok daha parlak, çok daha yaşanası... Sensiz her şey biraz eksik, biraz gri kalıyor.</p>
+                </div>
+                <div class="reason-card">
+                    <h3>En Güzel Kahkahalarım Seninle</h3>
+                    <p>Kimse beni senin gibi güldüremiyor, kimse ruhuma dokunamıyor. O içten gülüşünü tekrar duymayı çok özledim.</p>
+                </div>
+                <div class="reason-card">
+                    <h3>Yarım Kalan Hikayemiz</h3>
+                    <p>Bizim yazacak daha çok sayfamız, görecek daha çok yerimiz, yaşayacak binlerce güzel günümüz var. Bu hikaye burada bitmemeli...</p>
+                </div>
+                <div class="reason-card">
+                    <h3>Sana Olan Sevgim Hiç Bitmedi</h3>
+                    <p>Hatalarımız, kırgınlıklarımızı geride bırakalım. Kalbimde hep sana ait olan o yer, hala senin için çarpıyor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- SECTION 6: FINAL MESSAGE -->
+    <!-- ═══════════════════════════════════ -->
+    <section id="final-section" class="section">
+        <div class="section-inner final-content reveal">
+            <div class="final-heart-beat">💕</div>
+            <h2 class="final-title">Bayramda Küslük Olmaz Şekerim Benim Gel</h2>
+            <p class="final-text">Gel, yeni bir başlangıç yapalım. Bayramın neşesiyle, sevgimizle küslükleri unutalım... 🥺</p>
+            <p class="bayram-msg">🍬 İyi Bayramlar Sevgilim 🍬</p>
+            <div class="final-hearts" id="final-hearts"></div>
+            <button class="celebrate-btn" onclick="javascript:window.scrollTo({top: 0, behavior: 'smooth'})">Başa Dön ve Kalbimi Gör ✨</button>
+        </div>
+    </section>
+
+    <!-- Lightbox for photos -->
+    <div id="lightbox" class="lightbox hidden" onclick="closeLightbox()">
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
